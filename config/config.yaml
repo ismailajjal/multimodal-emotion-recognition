@@ -1,0 +1,43 @@
+project:
+  name: "Multimodal Emotion Recognition"
+  seed: 42
+
+labels:
+  classes: ["neutral", "joy", "sadness", "anger", "fear", "disgust", "surprise"]
+  num_classes: 7
+  label2id:
+    neutral: 0
+    joy: 1
+    sadness: 2
+    anger: 3
+    fear: 4
+    disgust: 5
+    surprise: 6
+  id2label:
+    0: "neutral"
+    1: "joy"
+    2: "sadness"
+    3: "anger"
+    4: "fear"
+    5: "disgust"
+    6: "surprise"
+
+data:
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  video:
+    image_size: 224
+    fps: 15
+  audio:
+    sample_rate: 16000
+    duration_sec: 3.0
+    n_mfcc: 40
+  window_sec: 2.0
+
+models:
+  face_backbone: "efficientnet_b0"
+  audio_backbone: "facebook/wav2vec2-base"
+  whisper_size: "base"
+  text_backbone: "distilbert-base-uncased"

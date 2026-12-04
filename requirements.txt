@@ -1,0 +1,27 @@
+# Deep Learning & Vision
+torch>=2.1.0
+torchvision>=0.16.0
+timm>=0.9.12
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+
+# Audio & NLP
+librosa>=0.10.1
+torchaudio>=2.1.0
+soundfile>=0.12.1
+transformers>=4.36.0
+openai-whisper>=20231117
+accelerate>=0.25.0
+
+# Data Science, Baselines & Évaluation
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+PyYAML>=6.0.1
+tqdm>=4.66.0
+
+# Interface & Export
+streamlit>=1.30.0
+fpdf2>=2.7.6
